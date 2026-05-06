@@ -9,3 +9,7 @@ new QRCode(document.getElementById("qrcode"), {
   colorLight: "#ffffff",
   correctLevel: QRCode.CorrectLevel.H
 });
+
+window.onload = function () {
+  window.scrollTo(0, 0);
+};
